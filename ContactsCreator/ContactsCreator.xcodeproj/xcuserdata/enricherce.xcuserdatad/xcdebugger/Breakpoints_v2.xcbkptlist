@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "5DEE1680-CAC0-4E19-AD27-4A6882E10F86"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "620A1D5D-F7D0-485C-AAA6-F89F6BDD8BF2"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ContactsCreator/ContactViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "19"
+            endingLineNumber = "19"
+            landmarkName = "createContacts(count:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "620A1D5D-F7D0-485C-AAA6-F89F6BDD8BF2 - ac13aeac95c37801"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "ContactsCreator.ContactViewModel.createContacts(count: Swift.Int) -&gt; ()"
+                  moduleName = "ContactsCreator.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/enricherce/Documents/Desenvolupament/provesSwiftUI/ContactsCreator/ContactsCreator/ContactViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "19"
+                  endingLineNumber = "19">
+               </Location>
+               <Location
+                  uuid = "620A1D5D-F7D0-485C-AAA6-F89F6BDD8BF2 - e5093d3c33790be7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Sendable (Swift.Bool, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in ContactsCreator.ContactViewModel.createContacts(count: Swift.Int) -&gt; ()"
+                  moduleName = "ContactsCreator.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/enricherce/Documents/Desenvolupament/provesSwiftUI/ContactsCreator/ContactsCreator/ContactViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "19"
+                  endingLineNumber = "19">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
